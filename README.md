@@ -158,7 +158,7 @@ API available at `http://localhost:8000`
 ## Project Structure
 
 ```
-BDD_Tests/
+dynamic_bdd_test_generator/
 ├── main.py              # Core BDD test generator (main script)
 ├── test_runner.py       # Test execution utility with timeout handling
 ├── api_server.py        # FastAPI REST server (optional)
